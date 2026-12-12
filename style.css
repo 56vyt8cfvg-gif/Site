@@ -218,3 +218,13 @@ footer .links a:hover{border-color:rgba(255,211,106,.3)}
 .card.rv.in:hover,.civ.rv.in:hover{transform:translateY(-4px)}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.btn2.disc::after{animation:none}*{scroll-behavior:auto}}
 @media(max-width:600px){.grid{gap:12px}.grid .card{display:grid;grid-template-columns:54px 1fr;column-gap:14px;align-items:start;padding:18px}.grid .card .ic{grid-row:span 2}.grid .card h3{margin:4px 0 4px;font-size:21px}.grid .card p{font-size:15px}section{padding:64px 0}}
+
+/* actus */
+.actus .sub{color:var(--mut);margin:6px 0 26px}
+.actus .post{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 22px}
+.actus .post time{display:block;color:var(--gold2);font-size:14px;text-transform:capitalize}
+.actus .post h2{font-size:24px;margin:4px 0 12px}
+.actus .post p{margin:12px 0 0}
+.actus .med{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:12px}
+.actus .med img,.actus .med video{width:100%;flex:0 0 100%;scroll-snap-align:start;border-radius:12px;max-height:620px;object-fit:contain;background:#000}
+.actus .med.multi img,.actus .med.multi video{flex-basis:82%}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr" data-l="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Actus · Royaumes de poche</title>
+<meta name="description" content="Bâtis ton royaume, lève tes armées et écrase tes rivaux. Un vrai jeu de stratégie en temps réel pour iPhone : 4 civilisations, des batailles épiques et des mondes vivants.">
+<meta property="og:title" content="Royaumes de poche">
+<meta property="og:description" content="Un royaume entier dans ta poche. Stratégie en temps réel pour iPhone.">
+<meta property="og:image" content="hero.jpg">
+<meta name="theme-color" content="#120a04">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<script>try{var L=['fr','en','es','de','pt','it','zh'],n=(navigator.language||'en').slice(0,2),l=localStorage.getItem('rdpSiteLang')||(L.indexOf(n)>=0?n:'en');document.documentElement.dataset.l=l;document.documentElement.lang=l}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="logo.png" alt=""><span>Royaumes de poche</span></a>
+  <nav class="nav">
+    <a href="index.html#jeu"><span class="fr">Le jeu</span><span class="en">The game</span><span class="es">El juego</span><span class="de">Das Spiel</span><span class="pt">O jogo</span><span class="it">Il gioco</span><span class="zh">游戏介绍</span></a>
+    <a href="index.html#civilisations"><span class="fr">Civilisations</span><span class="en">Civilizations</span><span class="es">Civilizaciones</span><span class="de">Zivilisationen</span><span class="pt">Civilizações</span><span class="it">Civiltà</span><span class="zh">文明</span></a>
+    <a href="index.html#images"><span class="fr">Images</span><span class="en">Screenshots</span><span class="es">Imágenes</span><span class="de">Bilder</span><span class="pt">Imagens</span><span class="it">Immagini</span><span class="zh">游戏截图</span></a>
+    <a href="actus.html"><span class="fr">Actus</span><span class="en">News</span><span class="es">Noticias</span><span class="de">News</span><span class="pt">Notícias</span><span class="it">Notizie</span><span class="zh">动态</span></a>
+    <a href="assistance.html"><span class="fr">Assistance</span><span class="en">Support</span><span class="es">Soporte</span><span class="de">Support</span><span class="pt">Suporte</span><span class="it">Assistenza</span><span class="zh">支持</span></a>
+    <select class="langsel" aria-label="Langue"><option value="fr">🇫🇷 FR</option><option value="en">🇬🇧 EN</option><option value="es">🇪🇸 ES</option><option value="de">🇩🇪 DE</option><option value="pt">🇵🇹 PT</option><option value="it">🇮🇹 IT</option><option value="zh">🇨🇳 中文</option></select>
+  </nav>
+</div></header>
+<main class="doc actus"><h1 class="gold"><span class="fr">Actus</span><span class="en">News</span><span class="es">Noticias</span><span class="de">News</span><span class="pt">Notícias</span><span class="it">Notizie</span><span class="zh">动态</span></h1>
+<p class="sub"><span class="fr">Chaque jour, du nouveau sur Royaumes de poche : astuces, civilisations, unités, campagne et coulisses du jeu.</span><span class="en">Something new about Royaumes de poche every day: tips, civilizations, units, campaign and behind the scenes.</span><span class="es">Cada día algo nuevo sobre Royaumes de poche: consejos, civilizaciones, unidades, campaña y entresijos del juego.</span><span class="de">Jeden Tag etwas Neues zu Royaumes de poche: Tipps, Zivilisationen, Einheiten, Kampagne und Blick hinter die Kulissen.</span><span class="pt">Todos os dias algo novo sobre Royaumes de poche: dicas, civilizações, unidades, campanha e bastidores.</span><span class="it">Ogni giorno qualcosa di nuovo su Royaumes de poche: consigli, civiltà, unità, campagna e dietro le quinte.</span><span class="zh">每天都有《Royaumes de poche》的新内容：技巧、文明、单位、战役和幕后故事。</span></p>
+<div id="fil"></div>
+<p class="vide" hidden><span class="fr">Les premières actus arrivent très bientôt.</span><span class="en">The first news is coming very soon.</span><span class="es">Las primeras noticias llegarán muy pronto.</span><span class="de">Die ersten News kommen sehr bald.</span><span class="pt">As primeiras notícias chegam muito em breve.</span><span class="it">Le prime notizie arrivano molto presto.</span><span class="zh">首批动态即将发布。</span></p>
+<p class="cta" style="margin-top:34px"><a class="btn" href="https://apps.apple.com/fr/app/royaumes-de-poche/id6834372925">📲 <span class="fr">Télécharger sur l'App Store</span><span class="en">Download on the App Store</span><span class="es">Descargar en la App Store</span><span class="de">Im App Store laden</span><span class="pt">Descarregar na App Store</span><span class="it">Scarica dall'App Store</span><span class="zh">在 App Store 下载</span></a></p>
+</main>
+<script>(function(){
+var f=document.getElementById('fil'),lg=document.documentElement.dataset.l||'fr';
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function dt(d){try{return new Date(d+'T12:00:00').toLocaleDateString(document.documentElement.lang||'fr',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){return d}}
+fetch('actus/posts.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){
+ var ps=(j.posts||[]).slice().sort(function(a,b){return a.date<b.date?1:-1});
+ if(!ps.length){document.querySelector('.vide').hidden=false;return}
+ ps.forEach(function(p){
+  var m=(p.medias||[]).map(function(s){return /\.(mp4|mov|webm)$/i.test(s)?'<video src="'+esc(s)+'" controls playsinline preload="metadata"></video>':'<img src="'+esc(s)+'" alt="" loading="lazy">'}).join('');
+  var t=esc(p.texte||'').replace(/\n/g,'<br>');
+  var a=document.createElement('article');a.className='post';a.id=p.date;
+  a.innerHTML='<time>'+esc(dt(p.date))+'</time><h2>'+esc(p.titre||'')+'</h2>'+(m?'<div class="med'+((p.medias||[]).length>1?' multi':'')+'">'+m+'</div>':'')+'<p>'+t+'</p>';
+  f.appendChild(a)})
+}).catch(function(){document.querySelector('.vide').hidden=false})})()</script>
+<footer><div class="wrap">
+  <div class="links">
+    <a href="assistance.html"><span class="fr">Assistance</span><span class="en">Support</span><span class="es">Soporte</span><span class="de">Support</span><span class="pt">Suporte</span><span class="it">Assistenza</span><span class="zh">支持</span></a>
+    <a href="confidentialite.html"><span class="fr">Confidentialité</span><span class="en">Privacy</span><span class="es">Privacidad</span><span class="de">Datenschutz</span><span class="pt">Privacidade</span><span class="it">Privacy</span><span class="zh">隐私</span></a>
+    <a href="mailto:royaumesdepoche@gmail.com">royaumesdepoche@gmail.com</a>
+  </div>
+  © 2026 Maxime Bourqui · Royaumes de poche
+</div></footer>
+<script>(function(){var s=document.querySelector('.langsel');if(!s)return;s.value=document.documentElement.dataset.l;s.onchange=function(){var l=s.value;document.documentElement.dataset.l=l;document.documentElement.lang=l;try{localStorage.setItem('rdpSiteLang',l)}catch(e){}}})()</script>
+</body>
+</html>

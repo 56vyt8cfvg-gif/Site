@@ -1,0 +1,39 @@
+{
+ "posts": [
+  {
+   "date": "2026-12-11",
+   "titre": "Royaumes de poche est sur l'App Store !",
+   "texte": "Le jeu est enfin disponible sur iPhone. Un vrai jeu de stratégie en temps réel : 4 civilisations, des batailles, des mondes vivants, sans compte, sans publicité et même hors ligne.\n\nMerci pour vos premiers avis 5 étoiles ! 🙏",
+   "medias": [
+    "aubermont.jpg",
+    "sabbar.jpg",
+    "skarnheim.jpg",
+    "okanae.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "La Couronne brisée",
+   "texte": "Le roi Edmond est mort. Assassiné. Et tous les regards se tournent vers son fils, le prince Aldric, accusé à tort.\n\nC'est le début de « La Couronne brisée », la campagne de Royaumes de poche : 11 missions pour laver son nom et reprendre ce qui lui revient. Le premier chapitre est gratuit.\n\nÀ ton avis, qui a vraiment tué le roi ?",
+   "medias": [
+    "campagne1.jpg",
+    "campagne2.jpg",
+    "campagne3.jpg",
+    "campagne4.jpg",
+    "campagne5.jpg",
+    "campagne6.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "Des mondes vivants",
+   "texte": "Terre ferme, îles, savane, jungle et plage… Chaque carte a ses animaux sauvages et sa météo qui change. Girafes, zèbres, lions : ton royaume n'est jamais seul.\n\nEt toi, tu tiens combien de temps contre l'IA en Très difficile ? ⏱️⚔️",
+   "medias": [
+    "savane.jpg",
+    "mers.jpg",
+    "bataille.jpg",
+    "murailles.jpg"
+   ]
+  }
+ ]
+}
