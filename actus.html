@@ -41,8 +41,8 @@ fetch('actus/posts.json',{cache:'no-cache'}).then(function(r){return r.json()}).
  ps.forEach(function(p){
   var m=(p.medias||[]).map(function(s){return /\.(mp4|mov|webm)$/i.test(s)?'<video src="'+esc(s)+'" controls playsinline preload="metadata"></video>':'<img src="'+esc(s)+'" alt="" loading="lazy">'}).join('');
   var t=esc(p.texte||'').replace(/\n/g,'<br>');
-  var a=document.createElement('article');a.className='post';a.id=p.date;
-  a.innerHTML='<time>'+esc(dt(p.date))+'</time><h2>'+esc(p.titre||'')+'</h2>'+(m?'<div class="med'+((p.medias||[]).length>1?' multi':'')+'">'+m+'</div>':'')+'<p>'+t+'</p>';
+  var id=p.id||p.date,a=document.createElement('article');a.className='post';a.id=id;
+  a.innerHTML='<time>'+esc(dt(p.date))+'</time><h2><a href="actus/'+esc(id)+'/">'+esc(p.titre||'')+'</a></h2>'+(m?'<div class="med'+((p.medias||[]).length>1?' multi':'')+'">'+m+'</div>':'')+'<p>'+t+'</p>';
   f.appendChild(a)})
 }).catch(function(){document.querySelector('.vide').hidden=false})})()</script>
 <footer><div class="wrap">
