@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "date": "2026-12-14",
+   "id": "2026-12-14",
+   "titre": "Siège dans la savane",
+   "texte": "Les béliers sont au pied des remparts. En pleine savane, une armée s'attaque à une cité de Sabbar, avec ses catapultes en renfort. Les murailles vont-elles tenir ? Une partie filmée telle quelle dans Royaumes de poche, sur iPhone.",
+   "medias": [
+    "actus/2026-12-14/video-45.mp4",
+    "actus/2026-12-14/1.jpg"
+   ]
+  },
+  {
    "date": "2026-12-11",
    "titre": "Royaumes de poche est sur l'App Store !",
    "texte": "Le jeu est enfin disponible sur iPhone. Un vrai jeu de stratégie en temps réel : 4 civilisations, des batailles, des mondes vivants, sans compte, sans publicité et même hors ligne.\n\nMerci pour vos premiers avis 5 étoiles ! 🙏",
