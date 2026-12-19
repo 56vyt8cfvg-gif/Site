@@ -1,6 +1,72 @@
 {
  "posts": [
   {
+   "date": "2026-12-19",
+   "id": "2026-12-19",
+   "titre": "Aubermont, la cité aux murailles",
+   "texte": "Cette semaine, place à Aubermont, la civilisation des bâtisseurs de châteaux. Une cité fortifiée sur une île, une armée lancée en pleine savane, puis une grande muraille au moment où les béliers arrivent à la porte. Leur unité spéciale, l'Arbalétrier, frappe de loin. Aubermont est jouable gratuitement dans Royaumes de poche.",
+   "medias": [
+    "actus/2026-12-19/1.jpg",
+    "actus/2026-12-19/2.jpg",
+    "actus/2026-12-19/3.jpg",
+    "actus/2026-12-19/4.jpg",
+    "actus/2026-12-19/5.jpg",
+    "actus/2026-12-19/6.jpg",
+    "actus/2026-12-19/7.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "id": "2026-12-18",
+   "titre": "4 capitales : laquelle est la tienne ?",
+   "texte": "Quatre civilisations, quatre capitales filmées dans le jeu : Aubermont sur la terre ferme, Sabbar dans la savane, Skarnheim sur une carte de continents et Okanaé au cœur de la jungle. Chacune a ses bâtiments, ses murailles et son unité spéciale. Laquelle choisirais-tu pour ta prochaine partie ?",
+   "medias": [
+    "actus/2026-12-18/1.jpg",
+    "actus/2026-12-18/2.jpg",
+    "actus/2026-12-18/3.jpg",
+    "actus/2026-12-18/4.jpg",
+    "actus/2026-12-18/5.jpg",
+    "actus/2026-12-18/6.jpg",
+    "actus/2026-12-18/7.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "id": "2026-12-17",
+   "titre": "Assaut sur Skarnheim",
+   "texte": "Une cité de Skarnheim, bien à l'abri derrière ses palissades et ses murs de pierre. Mais les béliers sont déjà à la porte, chevaliers et archers en renfort, pendant que les défenseurs sortent pour les repousser. Qui va tenir ? Une partie filmée telle quelle dans Royaumes de poche, sur iPhone.",
+   "medias": [
+    "actus/2026-12-17/video-45.mp4",
+    "actus/2026-12-17/1.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "id": "2026-12-16",
+   "titre": "Choc des armées",
+   "texte": "Savane, bord de lac, forêt de palmiers : trois cartes, trois batailles capturées telles quelles dans le jeu. Les soldats de Skarnheim, de Sabbar et d'Aubermont croisent le fer au milieu des animaux sauvages. Épéistes, archers, chevaliers et engins de siège : à toi de trouver le bon mélange pour tenir le terrain.",
+   "medias": [
+    "actus/2026-12-16/1.jpg",
+    "actus/2026-12-16/2.jpg",
+    "actus/2026-12-16/3.jpg",
+    "actus/2026-12-16/4.jpg",
+    "actus/2026-12-16/5.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "id": "2026-12-15",
+   "titre": "La cité d'Okanaé",
+   "texte": "Au cœur de la jungle, la cité d'Okanaé s'abrite derrière ses palissades : huttes, tours de guet et champs gagnés sur la forêt. Plus loin, sur une carte de continents, deux armées se font face de part et d'autre d'une rivière. Des images capturées telles quelles dans Royaumes de poche, sur iPhone.",
+   "medias": [
+    "actus/2026-12-15/1.jpg",
+    "actus/2026-12-15/2.jpg",
+    "actus/2026-12-15/3.jpg",
+    "actus/2026-12-15/4.jpg",
+    "actus/2026-12-15/5.jpg"
+   ]
+  },
+  {
    "date": "2026-12-14",
    "id": "2026-12-14",
    "titre": "Siège dans la savane",
