@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "date": "2026-12-20",
+   "id": "2026-12-20",
+   "titre": "Combien de cavaliers pour battre 40 soldats ?",
+   "texte": "En pleine savane, les cavaliers de Sabbar, méharistes et mamelouks, affrontent 40 épéistes et archers. Premier essai avec 10 cavaliers, deuxième avec 20 : le compteur défile en direct et le résultat est filmé tel quel dans le jeu. Et toi, combien en aurais-tu envoyé ?",
+   "medias": [
+    "actus/2026-12-20/video-45.mp4",
+    "actus/2026-12-20/1.jpg"
+   ]
+  },
+  {
    "date": "2026-12-19",
    "id": "2026-12-19",
    "titre": "Aubermont, la cité aux murailles",
