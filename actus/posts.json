@@ -1,6 +1,20 @@
 {
  "posts": [
   {
+   "date": "2026-12-22",
+   "id": "2026-12-22",
+   "titre": "Okanaé : le test du Sarbacanier",
+   "texte": "Cette semaine, place à Okanaé, le peuple des plaines et des forêts. On a mis 16 Sarbacaniers, leur unité spéciale, à l'épreuve dans le jeu : d'abord contre 16 Épéistes, puis contre 10 Chevaliers. Le premier combat se gagne de justesse, le second tourne à la déroute. La leçon : protège tes Sarbacaniers des cavaliers !",
+   "medias": [
+    "actus/2026-12-22/1.jpg",
+    "actus/2026-12-22/2.jpg",
+    "actus/2026-12-22/3.jpg",
+    "actus/2026-12-22/4.jpg",
+    "actus/2026-12-22/5.jpg",
+    "actus/2026-12-22/6.jpg"
+   ]
+  },
+  {
    "date": "2026-12-21",
    "id": "2026-12-21",
    "titre": "Skarnheim, les guerriers du Nord",
