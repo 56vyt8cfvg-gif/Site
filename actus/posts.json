@@ -1,6 +1,20 @@
 {
  "posts": [
   {
+   "date": "2026-12-24",
+   "id": "2026-12-24",
+   "titre": "Il neige sur le royaume",
+   "texte": "Pour le réveillon, on a lancé des parties sous la neige : une cité de Skarnheim toute blanche, des forêts enneigées et un siège contre les murailles d'Aubermont. Dans le jeu, la neige n'est pas qu'un décor : elle ralentit les troupes de 15 %, tandis que la pluie et le brouillard gênent les archers. Même carte, deux ambiances… et un défi pour les fêtes : combien de temps tiens-tu contre l'IA en Très difficile ?",
+   "medias": [
+    "actus/2026-12-24/1.jpg",
+    "actus/2026-12-24/2.jpg",
+    "actus/2026-12-24/3.jpg",
+    "actus/2026-12-24/4.jpg",
+    "actus/2026-12-24/5.jpg",
+    "actus/2026-12-24/6.jpg"
+   ]
+  },
+  {
    "date": "2026-12-23",
    "id": "2026-12-23",
    "titre": "20 Arbalétriers contre 10 Chevaliers : qui gagne ?",
