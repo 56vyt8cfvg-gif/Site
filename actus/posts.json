@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "date": "2026-12-25",
+   "id": "2026-12-25",
+   "titre": "Le royaume fait peau neuve",
+   "texte": "La nouvelle version de Royaumes de poche est disponible sur iPhone. Les 4 civilisations ont des bâtiments tout neufs : les tours rondes d'Aubermont, les coupoles de Sabbar, les grandes maisons de bois de Skarnheim et les tipis d'Okanaé. La savane est plus vivante, avec ses éléphants, girafes et zèbres, et la partie se joue désormais en paysage, sur tout l'écran. Joyeux Noël à tout le royaume !",
+   "medias": [
+    "actus/2026-12-25/1.jpg",
+    "actus/2026-12-25/2.jpg",
+    "actus/2026-12-25/3.jpg",
+    "actus/2026-12-25/4.jpg",
+    "actus/2026-12-25/5.jpg",
+    "actus/2026-12-25/6.jpg",
+    "actus/2026-12-25/7.jpg",
+    "actus/2026-12-25/8.jpg"
+   ]
+  },
+  {
    "date": "2026-12-24",
    "id": "2026-12-24",
    "titre": "Il neige sur le royaume",
