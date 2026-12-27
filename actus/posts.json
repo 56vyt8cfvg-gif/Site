@@ -1,6 +1,21 @@
 {
  "posts": [
   {
+   "date": "2026-12-27",
+   "id": "2026-12-27",
+   "titre": "4 peuples, 4 terres",
+   "texte": "Une île pour les clans de Skarnheim, la savane pour les coupoles de Sabbar, la jungle pour les tipis d'Okanaé et un grand château pour Aubermont. Dans Royaumes de poche, chaque peuple a ses propres bâtiments et son unité spéciale : Berserker, Méhariste, Sarbacanier ou Arbalétrier. Et toi, tu choisis qui ?",
+   "medias": [
+    "actus/2026-12-27/1.jpg",
+    "actus/2026-12-27/2.jpg",
+    "actus/2026-12-27/3.jpg",
+    "actus/2026-12-27/4.jpg",
+    "actus/2026-12-27/5.jpg",
+    "actus/2026-12-27/6.jpg",
+    "actus/2026-12-27/7.jpg"
+   ]
+  },
+  {
    "date": "2026-12-25",
    "id": "2026-12-25",
    "titre": "Le royaume fait peau neuve",
