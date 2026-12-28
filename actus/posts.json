@@ -1,6 +1,21 @@
 {
  "posts": [
   {
+   "date": "2026-12-28",
+   "id": "2026-12-28",
+   "titre": "Qui bat qui ?",
+   "texte": "Dans Royaumes de poche, chaque troupe a sa proie et son prédateur. Les Fantassins font trois fois plus de dégâts aux Chevaliers, aux Paladins et aux Méharistes ; les Chevaliers font deux fois plus de dégâts aux Archers ; et les Archers font 1,6 fois plus de dégâts aux Fantassins. Une armée d'une seule troupe a toujours un point faible : mélange tes troupes. Et toi, tu mets quoi en première ligne ?",
+   "medias": [
+    "actus/2026-12-28/1.jpg",
+    "actus/2026-12-28/2.jpg",
+    "actus/2026-12-28/3.jpg",
+    "actus/2026-12-28/4.jpg",
+    "actus/2026-12-28/5.jpg",
+    "actus/2026-12-28/6.jpg",
+    "actus/2026-12-28/7.jpg"
+   ]
+  },
+  {
    "date": "2026-12-27",
    "id": "2026-12-27",
    "titre": "4 peuples, 4 terres",
