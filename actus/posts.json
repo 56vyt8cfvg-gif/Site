@@ -1,6 +1,20 @@
 {
  "posts": [
   {
+   "date": "2026-12-30",
+   "id": "2026-12-30",
+   "titre": "Sabbar, la cité du désert en un seul panorama",
+   "texte": "Aujourd'hui, cap sur la savane avec une cité du sultanat de Sabbar, capturée dans le jeu en un seul grand panorama : les remparts et les fermes, l'hôtel de ville au cœur de la cité, puis le château et 24 Méharistes prêts à sortir. Le Méhariste, unité spéciale de Sabbar, arrive dès l'Âge féodal et fait deux fois plus de dégâts aux Chevaliers et aux Paladins. Avec Sabbar, tu miserais plutôt sur l'or ou sur la charge ?",
+   "medias": [
+    "actus/2026-12-30/1.jpg",
+    "actus/2026-12-30/2.jpg",
+    "actus/2026-12-30/3.jpg",
+    "actus/2026-12-30/4.jpg",
+    "actus/2026-12-30/5.jpg",
+    "actus/2026-12-30/6.jpg"
+   ]
+  },
+  {
    "date": "2026-12-29",
    "id": "2026-12-29",
    "titre": "Skarnheim en 3 actes : 18 Berserkers contre 12 Chevaliers",
