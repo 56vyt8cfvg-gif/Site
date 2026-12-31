@@ -1,6 +1,20 @@
 {
  "posts": [
   {
+   "date": "2026-12-31",
+   "id": "2026-12-31",
+   "titre": "Tiendras-tu le siège ? Une cité d'Aubermont assiégée",
+   "texte": "Pour finir l'année, on a lancé une partie sur terre ferme et laissé l'ennemi marcher sur une cité d'Aubermont : chevaliers, épéistes, archers, béliers et catapultes face aux murailles, aux tours et au château. Le bélier fait d'énormes dégâts aux portes et aux murs, mais il n'attaque pas les unités : c'est le moment de sortir les défenseurs. Avec Aubermont, tes bâtiments ont 20 % de points de vie en plus. Et toi, tu tiens les murailles ou tu sors à la rencontre de l'ennemi ?",
+   "medias": [
+    "actus/2026-12-31/1.jpg",
+    "actus/2026-12-31/2.jpg",
+    "actus/2026-12-31/3.jpg",
+    "actus/2026-12-31/4.jpg",
+    "actus/2026-12-31/5.jpg",
+    "actus/2026-12-31/6.jpg"
+   ]
+  },
+  {
    "date": "2026-12-30",
    "id": "2026-12-30",
    "titre": "Sabbar, la cité du désert en un seul panorama",
