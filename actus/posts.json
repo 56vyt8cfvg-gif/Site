@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "date": "2027-01-01",
+   "id": "2027-01-01",
+   "titre": "4 peuples, 1 seul choix : ton peuple pour 2027 ?",
+   "texte": "Pour commencer 2027, on a filmé dans le jeu l'unité spéciale de chacun des quatre peuples, sur sa propre terre : les Arbalétriers d'Aubermont en terre ferme, les Méharistes de Sabbar dans la savane, les Berserkers de Skarnheim sur des îles enneigées et les Sarbacaniers d'Okanaé dans la jungle, sous la pluie. Chaque peuple a ses forces : constructions 30 % plus rapides pour Aubermont, or récolté +25 % pour Sabbar, infanterie +10 % d'attaque pour Skarnheim, tirs 20 % plus rapides pour Okanaé. Bonne année à tous les bâtisseurs de royaumes ! Et toi, quel peuple choisis-tu pour 2027 ?",
+   "medias": [
+    "actus/2027-01-01/video-45.mp4",
+    "actus/2027-01-01/1.jpg"
+   ]
+  },
+  {
    "date": "2026-12-31",
    "id": "2026-12-31",
    "titre": "Tiendras-tu le siège ? Une cité d'Aubermont assiégée",
