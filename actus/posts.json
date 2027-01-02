@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "date": "2027-01-02",
+   "id": "2027-01-02",
+   "titre": "6 cartes, 6 mondes : tu lances ta partie où ?",
+   "texte": "Terre ferme, continents, îles, jungle, savane ou plage : dans Royaumes de poche, chaque partie commence sur un monde différent. On a posé une cité sur chacun des six types de cartes et on l'a photographiée vue du ciel, directement dans le jeu. Aubermont en terre ferme, Okanaé sur les continents et dans la jungle, Skarnheim sur les îles et Sabbar dans la savane, puis une longue plage face à la mer. Et toi, tu lances ta partie où ?",
+   "medias": [
+    "actus/2027-01-02/1.jpg",
+    "actus/2027-01-02/2.jpg",
+    "actus/2027-01-02/3.jpg",
+    "actus/2027-01-02/4.jpg",
+    "actus/2027-01-02/5.jpg",
+    "actus/2027-01-02/6.jpg",
+    "actus/2027-01-02/7.jpg",
+    "actus/2027-01-02/8.jpg"
+   ]
+  },
+  {
    "date": "2027-01-01",
    "id": "2027-01-01",
    "titre": "4 peuples, 1 seul choix : ton peuple pour 2027 ?",
